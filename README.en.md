@@ -232,13 +232,21 @@ It is forbidden to:
 
 Automatic farms are allowed as long as they do not break rules 2.5 and 2.6.
 
+Punishment: Ban for 7 days.
+
 ### 3.14. Real-money trading.
 
 Selling or buying in-game items, resources, currency or services for real money outside the project's official donations is forbidden.
 
+Punishment: Ban for 30 days / Permanent ban.
+
 ### 3.15. Donations.
 
 Donations are non-refundable.
+
+### 3.16. Disrupting another player's dungeon run.
+
+It is forbidden to take a slot in a dungeon lobby in order to sabotage another player's run.
 
 ## 4. Chat rules
 
