@@ -37,6 +37,8 @@ Having several accounts is allowed, but it is forbidden to:
 - Use extra accounts to evade punishments (bans, mutes) or restrictions placed on the main account.
 - Give your alternate accounts to other players so they can break the rules.
 
+Different people from the same household may play at the same time from one IP address.
+
 Punishment: Warning and progress reset / Ban of all linked accounts and the IP address for 7–30 days.
 
 ### 1.3. Nicknames, skins, prefixes, and clan names.
@@ -174,7 +176,9 @@ The following are forbidden:
 - Cheat clients that give an advantage (Fly, KillAura, X-Ray).
 - Resource packs with transparent textures, ore highlighting, or minimaps that reveal caves.
 
-Reduced punishment: voluntary confession during a check: ban for 7 days.
+Punishment: Permanent ban.
+
+Reduced punishment: only in exceptional cases where the violation is not serious, or on voluntary confession during a check: ban for 7 days.
 
 Increased punishment: attempting to hide cheats: permanent ban.
 
@@ -219,6 +223,22 @@ It is forbidden to:
 - Create fake teams to artificially inflate ratings.
 
 Punishment: Warning + statistics reset / Ban for 3 days / Ban for 7 days.
+
+### 3.13. Macros, autoclickers and AFK-kick bypass.
+
+It is forbidden to:
+- Use macros or autoclickers.
+- Bypass the AFK kick in any way.
+
+Automatic farms are allowed as long as they do not break rules 2.5 and 2.6.
+
+### 3.14. Real-money trading.
+
+Selling or buying in-game items, resources, currency or services for real money outside the project's official donations is forbidden.
+
+### 3.15. Donations.
+
+Donations are non-refundable.
 
 ## 4. Chat rules
 
