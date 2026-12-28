@@ -248,6 +248,8 @@ Donations are non-refundable.
 
 It is forbidden to take a slot in a dungeon lobby in order to sabotage another player's run.
 
+Punishment: Warning / Jail 1 hour / Ban for 1 day.
+
 ## 4. Chat rules
 
 ### 4.1. Language of communication.
